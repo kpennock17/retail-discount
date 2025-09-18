@@ -25,5 +25,20 @@ for (let  product of products){
             break;
     }
     let promoPrice = product.price * (1-discount);
+    product.promoPrice = promoPrice;
+
 }
 
+console.log(products)
+
+
+
+const customers = [
+    {id: 1, customerType:"regular", couponCode: "SAVE10", taxRate: .07,
+    cart: [{sku: "T-001", qty: 2 },{sku: "S-002", qty: 3 }] },
+     {id: 2, customerType:"student", couponCode: "SAVE10", taxRate: .05,
+    cart: [{sku: "C-003", qty: 2 },{sku: "Comp-004", qty: 1 }] },
+     {id: 3, customerType:"senior", couponCode: "SAVE10", taxRate: .07,
+    cart: [{sku: "P-005", qty: 2 },{sku: "S-002", qty: 3 }] },
+
+]
